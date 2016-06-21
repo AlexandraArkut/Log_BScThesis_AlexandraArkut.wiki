@@ -475,6 +475,7 @@ of NYT data before 9/11
 ***
 ***
 **Tuesday 21 June**
+* Worked on Thesis, planning to send updated Methodology for additional feedback
 
 ***
 ***
